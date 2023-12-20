@@ -3,3 +3,4 @@
 0369. 🎨 style: standardize quote style
 0679. ♻️ chore: bump dependencies
 0099. 🚀 perf: reduce image load time
+0247. 🎨 style: apply consistent indentation
