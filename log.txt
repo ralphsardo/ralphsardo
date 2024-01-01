@@ -5,3 +5,4 @@
 0099. 🚀 perf: reduce image load time
 0247. 🎨 style: apply consistent indentation
 0265. 🎨 style: reformat files with black
+0083. 🎨 style: reformat files with black
