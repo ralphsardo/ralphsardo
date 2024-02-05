@@ -16,3 +16,4 @@
 0974. ✨ feat: add export to CSV option
 0947. 📚 docs: write FAQ section
 0616. 🚀 perf: lazy-load components
+0556. ✨ feat: support email verification
