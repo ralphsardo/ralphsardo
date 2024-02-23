@@ -23,3 +23,4 @@
 0709. ♻️ chore: bump dependencies
 0863. 🐛 fix: correct typo in registration form
 0348. ✅ test: test user registration edge cases
+0413. ✅ test: add integration test for /submit endpoint
