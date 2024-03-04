@@ -25,3 +25,4 @@
 0348. ✅ test: test user registration edge cases
 0413. ✅ test: add integration test for /submit endpoint
 0250. 📚 docs: update README with setup steps
+0410. 🎨 style: reformat files with black
