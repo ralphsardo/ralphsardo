@@ -27,3 +27,4 @@
 0250. 📚 docs: update README with setup steps
 0410. 🎨 style: reformat files with black
 0011. ✅ test: add unit test for quiz service
+0002. 🚀 perf: cache repeated calculations
