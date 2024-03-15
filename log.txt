@@ -29,3 +29,4 @@
 0011. ✅ test: add unit test for quiz service
 0002. 🚀 perf: cache repeated calculations
 0337. 📚 docs: document token refresh logic
+0492. 🎨 style: remove trailing whitespace
