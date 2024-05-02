@@ -41,3 +41,4 @@
 0787. ♻️ chore: rename env.example
 0144. ✅ test: increase coverage on auth module
 0155. ✨ feat: create admin dashboard
+0259. 🚀 perf: lazy-load components
