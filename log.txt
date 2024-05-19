@@ -43,3 +43,4 @@
 0155. ✨ feat: create admin dashboard
 0259. 🚀 perf: lazy-load components
 0469. 🚀 perf: lazy-load components
+0001. 🚀 perf: cache repeated calculations
