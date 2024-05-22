@@ -45,3 +45,4 @@
 0469. 🚀 perf: lazy-load components
 0001. 🚀 perf: cache repeated calculations
 0221. ✨ feat: add user authentication
+0730. ✅ test: test user registration edge cases
