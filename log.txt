@@ -47,3 +47,4 @@
 0221. ✨ feat: add user authentication
 0730. ✅ test: test user registration edge cases
 0078. ♻️ chore: update .gitignore
+0596. ♻️ chore: update .gitignore
