@@ -49,3 +49,4 @@
 0078. ♻️ chore: update .gitignore
 0596. ♻️ chore: update .gitignore
 0146. 🎨 style: apply consistent indentation
+0066. 🔧 refactor: clean up auth middleware
