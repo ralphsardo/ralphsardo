@@ -53,3 +53,4 @@
 0721. 🚀 perf: optimize database query for quiz results
 0953. 🎨 style: remove trailing whitespace
 0680. ♻️ chore: add GitHub actions badge
+0158. 📚 docs: clarify environment setup
