@@ -60,3 +60,4 @@
 0620. ✨ feat: implement quiz timer feature
 0389. 📚 docs: improve code comments in utils
 0650. ✅ test: add unit test for quiz service
+0816. 🔧 refactor: organize models into subfolders
