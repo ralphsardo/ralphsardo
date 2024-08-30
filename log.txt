@@ -67,3 +67,4 @@
 0735. ♻️ chore: add GitHub actions badge
 0942. ✅ test: increase coverage on auth module
 0806. 📚 docs: improve code comments in utils
+0577. ✨ feat: implement quiz timer feature
