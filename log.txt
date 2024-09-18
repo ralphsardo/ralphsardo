@@ -73,3 +73,4 @@
 0244. ✨ feat: add export to CSV option
 0048. 📚 docs: update README with setup steps
 0347. ♻️ chore: update .gitignore
+0574. ✨ feat: enable dark mode toggle
