@@ -74,3 +74,4 @@
 0048. 📚 docs: update README with setup steps
 0347. ♻️ chore: update .gitignore
 0574. ✨ feat: enable dark mode toggle
+0432. 🎨 style: apply consistent indentation
