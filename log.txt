@@ -78,3 +78,4 @@
 0846. ✨ feat: implement quiz timer feature
 0632. 🎨 style: remove trailing whitespace
 0648. ♻️ chore: bump dependencies
+0172. 📚 docs: add API usage examples
