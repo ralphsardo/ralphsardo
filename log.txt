@@ -92,3 +92,4 @@
 0657. 🎨 style: standardize quote style
 0016. 🎨 style: apply consistent indentation
 0586. 🎨 style: remove trailing whitespace
+0331. 🐛 fix: fix broken CSS in mobile view
