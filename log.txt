@@ -95,3 +95,4 @@
 0331. 🐛 fix: fix broken CSS in mobile view
 0142. ✨ feat: implement quiz timer feature
 0071. 🔧 refactor: refactor quiz grading logic
+0419. 🎨 style: remove trailing whitespace
