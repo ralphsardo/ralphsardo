@@ -97,3 +97,4 @@
 0071. 🔧 refactor: refactor quiz grading logic
 0419. 🎨 style: remove trailing whitespace
 0589. 🐛 fix: fix broken CSS in mobile view
+0241. 📚 docs: add API usage examples
