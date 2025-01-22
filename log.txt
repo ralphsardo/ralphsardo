@@ -100,3 +100,4 @@
 0241. 📚 docs: add API usage examples
 0694. 🎨 style: rename variables for clarity
 0434. 📚 docs: document token refresh logic
+0922. 📚 docs: write FAQ section
