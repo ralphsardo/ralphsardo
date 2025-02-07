@@ -107,3 +107,4 @@
 0865. ♻️ chore: add GitHub actions badge
 0564. 📚 docs: clarify environment setup
 0682. ♻️ chore: rename env.example
+0584. 🚀 perf: lazy-load components
