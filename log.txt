@@ -121,3 +121,4 @@
 0159. 🚀 perf: lazy-load components
 0866. 📚 docs: add API usage examples
 0854. ♻️ chore: rename env.example
+0045. 🎨 style: apply consistent indentation
