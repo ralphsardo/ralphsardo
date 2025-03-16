@@ -122,3 +122,4 @@
 0866. 📚 docs: add API usage examples
 0854. ♻️ chore: rename env.example
 0045. 🎨 style: apply consistent indentation
+0711. 🐛 fix: fix broken CSS in mobile view
