@@ -124,3 +124,4 @@
 0045. 🎨 style: apply consistent indentation
 0711. 🐛 fix: fix broken CSS in mobile view
 0613. 🐛 fix: prevent crash on empty input
+0920. 🔧 refactor: organize models into subfolders
