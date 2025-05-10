@@ -133,3 +133,4 @@
 0468. 📚 docs: update README with setup steps
 0493. ✨ feat: add user authentication
 0263. 📚 docs: add API usage examples
+0149. ✨ feat: add export to CSV option
