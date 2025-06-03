@@ -142,3 +142,4 @@
 0237. 🎨 style: standardize quote style
 0027. 📚 docs: clarify environment setup
 0395. 📚 docs: write FAQ section
+0651. ✨ feat: enable dark mode toggle
