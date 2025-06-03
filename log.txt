@@ -141,3 +141,4 @@
 0545. 🎨 style: standardize quote style
 0237. 🎨 style: standardize quote style
 0027. 📚 docs: clarify environment setup
+0395. 📚 docs: write FAQ section
