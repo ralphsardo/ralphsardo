@@ -143,3 +143,4 @@
 0027. 📚 docs: clarify environment setup
 0395. 📚 docs: write FAQ section
 0651. ✨ feat: enable dark mode toggle
+0405. ✅ test: mock database connection in test suite
