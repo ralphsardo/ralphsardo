@@ -149,3 +149,4 @@
 0169. 📚 docs: add API usage examples
 0408. ♻️ chore: add GitHub actions badge
 0473. 📚 docs: write FAQ section
+0585. 🚀 perf: lazy-load components
