@@ -160,3 +160,4 @@
 0746. ♻️ chore: add GitHub actions badge
 0502. 📚 docs: update README with setup steps
 0445. 📚 docs: improve code comments in utils
+0860. 🔧 refactor: organize models into subfolders
