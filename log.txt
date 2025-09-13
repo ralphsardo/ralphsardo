@@ -170,3 +170,4 @@
 0359. 🔧 refactor: clean up auth middleware
 0943. 🎨 style: rename variables for clarity
 0932. ✅ test: add integration test for /submit endpoint
+0935. 📚 docs: update README with setup steps
