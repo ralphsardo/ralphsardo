@@ -173,3 +173,4 @@
 0935. 📚 docs: update README with setup steps
 0950. 🎨 style: reformat files with black
 0645. 🐛 fix: resolve issue with date parsing
+0926. 🔧 refactor: organize models into subfolders
