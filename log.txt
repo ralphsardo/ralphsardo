@@ -174,3 +174,4 @@
 0950. 🎨 style: reformat files with black
 0645. 🐛 fix: resolve issue with date parsing
 0926. 🔧 refactor: organize models into subfolders
+0476. 🚀 perf: reduce image load time
