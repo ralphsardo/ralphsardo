@@ -180,3 +180,4 @@
 0143. ✨ feat: implement quiz timer feature
 0523. ♻️ chore: bump dependencies
 0575. ✅ test: add unit test for quiz service
+0629. 🔧 refactor: organize models into subfolders
