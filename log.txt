@@ -192,3 +192,4 @@
 0060. ♻️ chore: clean up unused files
 0838. 🎨 style: standardize quote style
 0597. 🚀 perf: cache repeated calculations
+0725. 🚀 perf: lazy-load components
